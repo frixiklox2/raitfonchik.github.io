@@ -75,20 +75,46 @@ footer{text-align:center;padding:35px;color:#666;border-top:1px solid #222}
  gap:15px;
  margin-top:30px;
 }
-.spec{
+/* НОВЫЕ РАЗДЕЛЫ */
+.live-box,.spec-box,.community-box{
  background:#111;
  border:1px solid #292929;
+ border-radius:15px;
+ padding:25px;
+ margin-top:30px;
+}
+.live-box iframe{
+ width:100%;
+ max-width:900px;
+ aspect-ratio:16/9;
+ border:0;
  border-radius:12px;
- padding:22px;
+}
+.spec-grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:15px;
+ margin-top:25px;
+}
+.spec-box h3{margin-bottom:15px}
+.spec-box p{color:#aaa;line-height:2}
+.spec-box span{color:white;font-weight:bold}
+.community-button{
+ display:inline-block;
+ background:white;
+ color:black;
+ padding:16px 28px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin-top:20px;
  transition:.3s;
 }
-.spec:hover{
- transform:translateY(-5px);
- border-color:white;
+.community-button:hover{
+ transform:scale(1.05);
+ background:#ccc;
 }
-.spec h3{margin-bottom:12px;font-size:19px}
-.spec p{color:#aaa;line-height:1.8}
-.spec span{color:white;font-weight:bold}
+
 </head>
 <body>
 
@@ -174,5 +200,7 @@ footer{text-align:center;padding:35px;color:#666;border-top:1px solid #222}
  </div>
 </section>
 
-</body>
+</body>1. 🎮 Мой Twitch — трансляции прямо на сайте.- <!-- TWITCH LIVE -->
+2. 🖥️ Мой ПК — RTX 4060, Ryzen 7 и остальное железо.- <!-- MY PC -->
+3. ✈️ Моё сообщество — кнопка перехода в Telegram.- <!-- COMMUNITY -->
 </html>
