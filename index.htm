@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAITFONCHIK | Official</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080808;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:25px 8%;display:flex;
+ justify-content:space-between;align-items:center;
+ border-bottom:1px solid #222;
+}
+.logo{font-size:23px;font-weight:900;letter-spacing:2px}
+nav a{color:#aaa;text-decoration:none;margin-left:20px}
+nav a:hover{color:white}
+.hero{
+ min-height:80vh;display:flex;
+ flex-direction:column;justify-content:center;
+ align-items:center;text-align:center;padding:30px;
+ background:radial-gradient(circle,#292929,#080808 65%);
+}
+.tag{color:#999;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(48px,10vw,100px);margin:25px 0;letter-spacing:-4px}
+.hero p{color:#aaa;font-size:18px}
+.btn{
+ display:inline-block;padding:16px 30px;
+ background:white;color:black;text-decoration:none;
+ border-radius:7px;font-weight:bold;margin-top:25px;
+ transition:.2s;
+}
+.btn:hover{transform:scale(1.06)}
+section{padding:80px 8%;border-top:1px solid #222}
+h2{font-size:38px}
+.subtitle{color:#999;line-height:1.7}
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;margin-top:35px;
+}
+.card{
+ background:#121212;border:1px solid #292929;
+ padding:30px;border-radius:12px;
+ transition:.2s;
+}
+.card:hover{transform:translateY(-5px);border-color:#777}
+.card h3{font-size:22px}
+.card p{color:#999;line-height:1.6}
+.card a{color:white;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:30px;color:#777;border-top:1px solid #222}
+@media(max-width:600px){
+ header{padding:20px 5%;flex-direction:column;gap:18px}
+ nav a{margin:0 8px;font-size:13px}
+ section{padding:60px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">RAITFONCHIK.</div>
+ <nav>
+  <a href="#about">ОБО МНЕ</a>
+  <a href="#socials">СОЦСЕТИ</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <div class="tag">WELCOME TO MY WEBSITE</div>
+ <h1>RAITFONCHIK</h1>
+ <p>Стримы • Видео • Общение</p>
+ <a class="btn" href="https://www.twitch.tv/raitfonchik" target="_blank">
+  СМОТРЕТЬ TWITCH ↗
+ </a>
+</div>
+
+<section id="about">
+ <div class="tag">01 / ABOUT</div>
+ <h2>О блогере</h2>
+ <p class="subtitle">
+  Добро пожаловать на сайт RAITFONCHIK!
+  Здесь собраны все мои социальные сети.
+  Подписывайся и присоединяйся к сообществу!
+ </p>
+</section>
+
+<section id="socials">
+ <div class="tag">02 / SOCIAL MEDIA</div>
+ <h2>Мои соцсети</h2>
+ <p class="subtitle">Подписывайся, чтобы ничего не пропустить.</p>
+
+ <div class="cards">
+  <div class="card">
+   <h3>🎮 TWITCH</h3>
+   <p>Стримы и прямые эфиры.</p>
+   <a href="https://www.twitch.tv/raitfonchik" target="_blank">ПЕРЕЙТИ ↗</a>
+  </div>
+
+  <div class="card">
+   <h3>✈️ TELEGRAM</h3>
+   <p>Новости и общение.</p>
+   <a href="https://t.me/raitfonchik" target="_blank">ПЕРЕЙТИ ↗</a>
+  </div>
+
+  <div class="card">
+   <h3>🎵 TIKTOK</h3>
+   <p>Видео и короткие ролики.</p>
+   <a href="https://www.tiktok.com/@raitfonchik_" target="_blank">ПЕРЕЙТИ ↗</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ © 2026 RAITFONCHIK. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
